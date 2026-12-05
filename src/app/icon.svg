@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+  <defs>
+    <linearGradient id="iconBlue" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B5ED7" />
+      <stop offset="100%" stop-color="#04245E" />
+    </linearGradient>
+    <linearGradient id="iconOrange" x1="10" y1="48" x2="56" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6A00" />
+      <stop offset="100%" stop-color="#FF9500" />
+    </linearGradient>
+    <linearGradient id="iconGreen" x1="8" y1="54" x2="52" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D8A00" />
+      <stop offset="100%" stop-color="#1DB922" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M17 48V18C17 14 21 12 25 14L41 32V19C41 15 44 13 47 13C50 13 52 15 52 19V45C52 49 48 51 44 49L28 31V48C28 51 25 53 22 53C19 53 17 51 17 48Z"
+    fill="url(#iconBlue)"
+  />
+  <path
+    d="M8 50C15 39 27 34 39 26C44 23 48 18 52 13L55 15C51 22 46 28 40 32C28 40 18 42 12 52Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M9 46C17 36 28 31 40 23C45 20 49 16 52 11L47 10L58 6L57 18L54 14C50 20 45 24 40 28C28 36 17 38 10 48Z"
+    fill="url(#iconOrange)"
+  />
+  <path
+    d="M7 53C15 42 27 37 40 29C45 26 50 22 53 16C50 24 45 30 39 34C27 43 18 45 13 54C11 54 9 54 7 53Z"
+    fill="url(#iconGreen)"
+  />
+</svg>

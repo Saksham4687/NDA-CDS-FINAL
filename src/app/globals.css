@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .ndacds-card-content,
+  .ndacds-card-footer {
+    padding: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .ndacds-card-content,
+    .ndacds-card-footer {
+      padding: 1.5rem;
+    }
+  }
+
+  .ndacds-card-header + .ndacds-card-content,
+  .ndacds-card-header + .ndacds-card-footer,
+  .ndacds-card-content + .ndacds-card-footer {
+    padding-top: 0;
+  }
+}
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f6f8;
+  --accent-primary: #8064a2;
+  --lavender-light: #ede4f7;
+  --lavender-soft: #f4effa;
+  --purple-dark: #44345d;
+  --text-secondary: #77717f;
+  --border-color: #e8e3ec;
+  --status-success: #6d9b79;
+  --status-warning: #d9a441;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #ffffff;
+  color: #44345d;
+  font-family: var(--font-inter), var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+/* Custom subtle lavender scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f6f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8cce6;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8064a2;
+}

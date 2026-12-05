@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" fill="none">
+  <defs>
+    <linearGradient id="ndacdsBlue" x1="130" y1="30" x2="290" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B5ED7" />
+      <stop offset="55%" stop-color="#06398A" />
+      <stop offset="100%" stop-color="#04245E" />
+    </linearGradient>
+    <linearGradient id="ndacdsOrange" x1="115" y1="130" x2="310" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6A00" />
+      <stop offset="100%" stop-color="#FF9500" />
+    </linearGradient>
+    <linearGradient id="ndacdsGreen" x1="105" y1="158" x2="290" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D8A00" />
+      <stop offset="100%" stop-color="#1DB922" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded N Base -->
+  <path
+    d="M148 148V52C148 39 162 32 173 40L246 99V56C246 43 256 35 268 35C280 35 288 43 288 56V138C288 151 274 158 263 150L190 91V148C190 158 181 165 169 165C157 165 148 158 148 148Z"
+    fill="url(#ndacdsBlue)"
+  />
+
+  <!-- Sweeping Tricolor Ribbon & Arrow -->
+  <!-- White backing separation -->
+  <path
+    d="M108 158C136 122 184 106 232 79C253 67 271 50 285 32L295 39C280 62 258 84 234 99C188 128 148 134 126 164Z"
+    fill="#FFFFFF"
+  />
+  <!-- Orange Top Band + Arrowhead -->
+  <path
+    d="M111 142C142 108 188 94 235 67C254 56 269 41 280 26L263 23L308 8L303 52L291 38C276 58 258 74 236 86C190 112 146 120 116 149Z"
+    fill="url(#ndacdsOrange)"
+  />
+  <!-- Green Bottom Band -->
+  <path
+    d="M104 166C134 128 184 114 235 88C257 77 274 62 288 44C276 68 256 89 233 104C185 135 149 141 129 170C120 171 111 170 104 166Z"
+    fill="url(#ndacdsGreen)"
+  />
+
+  <!-- NDACDS Wordmark -->
+  <g transform="translate(36, 178)">
+    <!-- N -->
+    <path d="M4 34L12 2H22L31 21L36 2H46L38 34H28L19 15L14 34H4Z" fill="#0A2240" />
+    <!-- D -->
+    <path d="M52 2H70C81 2 87 8 85 18C83 28 74 34 62 34H44L52 2ZM57 26H64C70 26 74 23 75 18C76 13 73 10 67 10H61L57 26Z" fill="#0A2240" />
+    <!-- A with orange inner triangle -->
+    <path d="M84 34L106 2H118L125 34H114L110 13L96 34H84Z" fill="#0A2240" />
+    <path d="M100 34L109 20L113 34H100Z" fill="#FF7A00" />
+    <!-- C -->
+    <path d="M159 12C157 10 154 9 150 9C143 9 138 13 137 18C136 23 139 27 146 27C150 27 154 25 157 23L155 32C151 34 147 35 142 35C130 35 124 28 126 18C128 8 138 1 151 1C156 1 160 2 163 4L159 12Z" fill="#0A2240" />
+    <!-- D -->
+    <path d="M168 2H186C197 2 203 8 201 18C199 28 190 34 178 34H160L168 2ZM173 26H180C186 26 190 23 191 18C192 13 189 10 183 10H177L173 26Z" fill="#0A2240" />
+    <!-- S -->
+    <path d="M236 10C233 9 229 8 225 8C221 8 218 9 218 11C218 13 221 14 226 15C234 17 238 20 237 26C235 32 228 35 218 35C211 35 206 34 202 31L205 24C209 26 213 27 218 27C223 27 226 26 226 24C226 22 224 21 218 20C210 18 206 15 208 10C209 4 216 1 226 1C231 1 236 2 239 4L236 10Z" fill="#0A2240" />
+  </g>
+
+  <!-- Tagline Bars + Text -->
+  <rect x="44" y="224" width="38" height="2.6" rx="1.3" fill="#FF7A00" />
+  <rect x="44" y="229" width="38" height="2.6" rx="1.3" fill="#138808" />
+  <text
+    x="210"
+    y="231"
+    text-anchor="middle"
+    font-family="Inter, Arial, sans-serif"
+    font-size="15"
+    font-weight="700"
+    font-style="italic"
+    fill="#0A2240"
+  >
+    Learn Today. Lead Tomorrow.
+  </text>
+  <rect x="338" y="224" width="38" height="2.6" rx="1.3" fill="#FF7A00" />
+  <rect x="338" y="229" width="38" height="2.6" rx="1.3" fill="#138808" />
+
+  <!-- Exams Subline -->
+  <text
+    x="210"
+    y="252"
+    text-anchor="middle"
+    font-family="Inter, Arial, sans-serif"
+    font-size="13.5"
+    font-weight="700"
+    letter-spacing="1.2"
+    fill="#0A2240"
+  >
+    NDA <tspan fill="#FF7A00">|</tspan> CDS <tspan fill="#FF7A00">|</tspan> AFCAT <tspan fill="#FF7A00">|</tspan> CAPF <tspan fill="#FF7A00">|</tspan> SSB <tspan fill="#FF7A00">|</tspan> ICG
+  </text>
+</svg>
